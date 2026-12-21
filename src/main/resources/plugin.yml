@@ -1,0 +1,13 @@
+name: CelesZone
+version: 1.0.0
+main: fun.celestix.celeszone.CelesZonePlugin
+api-version: '1.21'
+author: Shivaay
+commands:
+  celeszone:
+    description: Manage CelesZone regions and commands
+    permission: celeszone.admin
+permissions:
+  celeszone.admin:
+    description: Allows creating and editing CelesZones
+    default: op

@@ -1,0 +1,12 @@
+settings:
+  cooldown-seconds: 5
+  wand-name: "&6CelesZone Wand"
+  messages:
+    no-permission: "&cYou don't have permission."
+    wand-given: "&aCelesZone Wand mil gaya! Left-click = Pos 1, Right-click = Pos 2."
+    pos1-set: "&bPos 1 set: %x%, %y%, %z%"
+    pos2-set: "&bPos 2 set: %x%, %y%, %z%"
+    zone-created: "&aZone '%zone%' create ho gaya!"
+    zone-deleted: "&aZone '%zone%' delete ho gaya."
+
+zones: {}
